@@ -16,6 +16,7 @@ The goal is to move beyond one-size-fits-all marketing by identifying customers 
 **Original worksheet size:** 525,461 transaction rows and 8 columns. After the documented cleaning steps, 399,566 transaction rows remain (76.04% retention). These transactions represent 4,285 customers; 3,810 regular customers are used for clustering, while 475 IQR outliers are assigned to the three rule-based segments.
 
 The dataset contains transactions from a UK-based online retailer. Each row represents an invoice line / product transaction. Although the source workbook contains two yearly worksheets, this project uses only `Year 2009-2010` to keep a consistent observation period.
+The dataset is hosted in the repository's GitHub Releases and is loaded directly into the notebook using its release URL. No manual dataset download is required.
 
 ### Data dictionary
 
@@ -93,14 +94,13 @@ It applies the saved IQR thresholds first. If spending and/or frequency are outl
 Keep these files in the same project directory:
 
 ```text
-customer-segmentation/
+Online-Retail/
+├── customer_segmentation.ipynb
 ├── app.py
 ├── customer_model.joblib
 ├── requirements.txt
 └── README.md
 ```
-
-If you also want to keep the source data and notebook in the repository, place them in separate folders (for example, `data/` and `notebooks/`). The deployed app does not read the Excel dataset; it loads the exported model artifact.
 
 ### Setup and run locally
 
@@ -154,3 +154,5 @@ Use a compatible scikit-learn version when loading a joblib artifact. Pickle/job
 ## Acknowledgements
 
 Dataset: [Online Retail II – UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/502/online+retail+ii).
+Or
+use our release to import directly from our github repo : [Online-Retail Release](https://github.com/Malak-Abdulhamid/Online-Retail/releases/download/v1.0/online_retail_II.xlsx)
