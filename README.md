@@ -96,10 +96,10 @@ Keep these files in the same project directory:
 ```text
 Online-Retail/
 ├── customer_segmentation.ipynb
+├── README.md
 ├── app.py
 ├── customer_model.joblib
-├── requirements.txt
-└── README.md
+└── requirements.txt
 ```
 
 ### Setup and run locally
